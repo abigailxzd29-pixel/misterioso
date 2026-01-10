@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+  <meta charset="UTF-8">
+  <title>Para mi amigo</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+  <!-- VIDEO DE FONDO INICIO -->
+  <video autoplay muted loop playsinline class="bg-video" id="videoInicio">
+    <source src="videos/fondo-inicio.mp4" type="video/mp4">
+  </video>
+
+  <!-- LOGIN -->
+  <div id="login" class="card">
+    <h1>请输入密码</h1>
+
+    <input type="password" id="password">
+    <button onclick="checkPassword()">进入</button>
+
+    <div class="error" id="error">
+      嗯…好像还差一点，再试试吧 
+    </div>
+  </div>
+
+  <!-- VIDEO DE FONDO CARTA -->
+  <video autoplay muted loop playsinline class="bg-video hidden" id="videoCarta">
+    <source src="videos/fondo-carta.mp4" type="video/mp4">
+  </video>
+
+  <!-- AUDIO -->
+  <audio id="musicaCarta" src="audio/musica.mp3"></audio>
+
+  <!-- CARTA -->
+  <div id="letter" class="hidden carta">
+
+    <h2 class="title">写给我的朋友</h2>
+
+    <div class="text-block">
+      我想写这封信，其实没有什么特别的理由。<br>
+      只是突然觉得，你值得被认真感谢一次。<br>
+      虽然我们是在网络上认识的，<br>
+      但你却很真实。<br>
+      真实到让我在聊天的时候忘记距离，<br>
+      甚至忘记我们生活在不同的时区。<br><br>
+
+      和你说话是一件轻松的事。<br>
+      不需要想太多，不需要表现得很完美。<br>
+      有时候只是简单聊几句，<br>
+      心情就会变好。<br><br>
+
+      谢谢你愿意听我说话，<br>
+      即使我有时候话很多，<br>
+      有时候又突然安静。<br><br>
+
+      你让我意识到，<br>
+      好的友情不需要每天轰轰烈烈，<br>
+      只要在就已经很好了。
+    </div>
+
+    <div class="promise">
+      所以，我想答应你一件事。<br>
+      不会说太夸张的话，<br>
+      但我会珍惜这段友情。<br><br>
+
+      世界吵闹的时候，<br>
+      如果你想找个人聊聊，<br>
+      我希望我能在。<br><br>
+
+      如果哪天我们都很忙，<br>
+      没怎么联系，<br>
+      也没关系。<br>
+      真正的友情不会因为这样消失。
+    </div>
+
+    <div class="text-block center">
+      最后想说一句。<br>
+      你是个很好的人，<br>
+      即使有时候你自己不这么觉得。<br><br>
+
+      如果哪天你忘了这一点，<br>
+      没关系，<br>
+      我可以提醒你。<br><br>
+
+      —— Abi𐔌՞. .՞𐦯
+    </div>
+
+  </div>
+
+  <script src="js/script.js"></script>
+
+</body>
+</html>
